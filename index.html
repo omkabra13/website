@@ -3,37 +3,46 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Neon Shard: Overdrive</title>
+<title>My Games</title>
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@800;900&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
 <style>
   *{box-sizing:border-box;margin:0}
-  body{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;
-    background:radial-gradient(circle at 50% 30%,#1e1b4b 0%,#020617 70%);color:#e2e8f0;font-family:'Rajdhani',system-ui,sans-serif}
-  .wrap{max-width:560px}
-  h1{font-family:'Orbitron',system-ui,sans-serif;font-weight:900;font-size:clamp(2.2rem,8vw,4rem);letter-spacing:.08em;line-height:1.05;
-    color:#fff;text-shadow:0 0 24px rgba(217,70,239,.8),0 0 60px rgba(34,211,238,.4)}
-  h1 span{display:block;font-size:.45em;color:#22d3ee;letter-spacing:.5em;margin-top:.5em}
-  p{margin:1.5rem 0 2rem;font-size:1.25rem;font-weight:600;color:#94a3b8}
-  .play{display:inline-block;font-family:'Orbitron',system-ui,sans-serif;font-weight:800;font-size:1.2rem;letter-spacing:.2em;
-    padding:1rem 2.6rem;border-radius:12px;text-decoration:none;color:#020617;background:linear-gradient(90deg,#22d3ee,#d946ef);
-    box-shadow:0 0 28px rgba(34,211,238,.5);transition:transform .15s,box-shadow .15s}
-  .play:hover,.play:focus-visible{transform:scale(1.06);box-shadow:0 0 44px rgba(217,70,239,.7);outline:none}
-  ul{list-style:none;padding:0;margin-top:2.5rem;display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
-  li{padding:.35rem .9rem;border:1px solid #334155;border-radius:999px;font-size:1rem;color:#cbd5e1}
-  kbd{font-family:inherit;color:#22d3ee;font-weight:700}
+  body{min-height:100vh;padding:48px 20px;background:radial-gradient(circle at 50% 0%,#1e1b4b 0%,#020617 65%);
+    color:#e2e8f0;font-family:'Rajdhani',system-ui,sans-serif}
+  .wrap{max-width:960px;margin:0 auto}
+  h1{font-family:'Orbitron',system-ui,sans-serif;font-weight:900;font-size:clamp(1.8rem,6vw,2.8rem);letter-spacing:.1em;color:#fff;
+    text-shadow:0 0 24px rgba(217,70,239,.6)}
+  .sub{margin:.5rem 0 2rem;font-size:1.15rem;font-weight:600;color:#94a3b8}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
+  .card{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#0f172a;border:1px solid #334155;
+    border-radius:14px;overflow:hidden;transition:transform .15s,border-color .15s,box-shadow .15s}
+  .card:hover,.card:focus-visible{transform:translateY(-4px);border-color:#22d3ee;box-shadow:0 0 24px rgba(34,211,238,.3);outline:none}
+  .thumb{height:120px;display:flex;align-items:center;justify-content:center}
+  .thumb span{font-family:'Orbitron',system-ui,sans-serif;font-weight:900;font-size:1.5rem;letter-spacing:.12em;color:#fff;text-align:center;line-height:1.1}
+  .info{padding:12px 14px 14px}
+  .info h2{font-family:'Orbitron',system-ui,sans-serif;font-size:.95rem;letter-spacing:.06em;color:#fff}
+  .info p{margin-top:.35rem;font-size:1rem;color:#94a3b8;font-weight:600}
+  .tag{display:inline-block;margin-top:.6rem;padding:.1rem .6rem;border-radius:999px;border:1px solid #475569;font-size:.85rem;color:#22d3ee}
 </style>
 </head>
 <body>
   <main class="wrap">
-    <h1>NEON SHARD<span>OVERDRIVE</span></h1>
-    <p>Survive the neon arena. Beat the bosses, collect coins, and buy upgrades.</p>
-    <a class="play" href="game.html" target="_blank" rel="noopener">PLAY</a>
-    <ul>
-      <li><kbd>WASD</kbd> move</li>
-      <li><kbd>Mouse</kbd> aim and shoot</li>
-      <li><kbd>Space</kbd> dash</li>
-      <li><kbd>P</kbd> pause</li>
-    </ul>
+    <h1>MY GAMES</h1>
+    <p class="sub">Pick a game to play.</p>
+    <div class="grid">
+
+      <!-- GAME CARD: copy this whole <a> block to add another game -->
+      <a class="card" href="game.html" target="_blank" rel="noopener">
+        <div class="thumb" style="background:linear-gradient(135deg,#0e7490,#7e22ce 60%,#be185d)"><span>NEON<br>SHARD</span></div>
+        <div class="info">
+          <h2>Neon Shard: Overdrive</h2>
+          <p>Arena survival. Beat bosses, collect coins, buy upgrades.</p>
+          <span class="tag">Arena roguelite</span>
+        </div>
+      </a>
+      <!-- END GAME CARD -->
+
+    </div>
   </main>
 </body>
 </html>
